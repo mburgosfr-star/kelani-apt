@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: noble
+Components: main
+Date: Sat, 12 Dec 2026 09:37:40 +0000
+Label: Kelani
+Origin: Kelani
+Suite: noble
+MD5Sum:
+ 0354e9afc785465ed3ef9e54a528ab9b              881 main/binary-amd64/Packages
+ fab82629203d620bed6d8cf9543c4ddb              572 main/binary-amd64/Packages.gz
+SHA1:
+ 1f1a37b054a476d438272325a5683a7ebd8a2f8e              881 main/binary-amd64/Packages
+ 62d74aa54b36df0b1f56657db282d1332f8f42c9              572 main/binary-amd64/Packages.gz
+SHA256:
+ 1890d60c9d0ac1d8aa3d76a83b957aca5ac83ccdcb4694ba7f80659c3824112e              881 main/binary-amd64/Packages
+ 0aeb7291081742f7022ac613fa5b1f22d91a36c1061cde7727d9cc3f2f69f099              572 main/binary-amd64/Packages.gz
+SHA512:
+ 4c2b12d56e376ddc6214b87ea9978733b00ede349e6a0eb929857080353345940c916ec8f68fac26d989fc4d438eb8519c29da88b531addd68f5c9ea6214fad3              881 main/binary-amd64/Packages
+ 91458125d278b9ba120d7cfb688722bcef81e861665fd1c7fcc5014ece6b0107d52e5d77d62b98b522371a9ba04c4d67775159213710a6bd4b13b5e4f003ac90              572 main/binary-amd64/Packages.gz

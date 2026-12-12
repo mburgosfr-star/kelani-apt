@@ -1,0 +1,16 @@
+Package: kelani-desktop-prototype
+Architecture: amd64
+Version: 2.0.98~prototype.4
+Priority: optional
+Section: utils
+Maintainer: Kelani SBD Tracker contributors
+Depends: apparmor (>= 4.0), libgtk-3-0t64, libnotify4, pulseaudio-utils, libnss3, libasound2t64, libgbm1, libxss1, libatk-bridge2.0-0t64, libxkbcommon0, libdrm2, libcups2t64
+Filename: pool/main/k/kelani-desktop-prototype/kelani-desktop-prototype_2.0.98~prototype.4_amd64.deb
+Size: 98213378
+MD5sum: 2c89eefcd8749d96eddfa1a3a9b149d8
+SHA1: dbeab5f90b778e16baf93bdbde4adb5ebb88f7e9
+SHA256: 9da60e6533dc028db11e66708a55306caebb0c535bb4f15ebb2380ec6b2d1f35
+SHA512: 46587a325560a4607492bccf20decbefe0155dbf1f238bb0905acac2f09f18d6e9ea7661b37802d380f5aedeb3759f41b3d90bd19cff899abfa91bdead9cb809
+Description: Offline powerlifting tracker desktop prototype
+ Experimental desktop build for local testing. No automatic phone sync.
+
